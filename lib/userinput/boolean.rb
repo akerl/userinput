@@ -8,7 +8,7 @@ module UserInput
       @separator = ' [y/n]?' if @separator == '?'
     end
 
-    def ask
+    def ask # rubocop:disable Naming/PredicateMethod
       /y/i.match?(super)
     end
   end
